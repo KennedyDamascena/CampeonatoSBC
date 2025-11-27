@@ -21,8 +21,8 @@
                         <td scope="row">{{$id->primeiroTime}}</td>
                         <td scope="row">{{$id->segundoTime}}</td>
                         <td scope="row">{{$id->pontuacaoA}}</td>
-                        <td scope="row">{{$id->pontuacaoB}}</td>
-                        <td scope="row">{{$id->dataJogo}}</td>
+                        <td scope="row">{{$id->pontuacaoB}}</td>                       
+                        <td scope="row">{{ \Carbon\Carbon::parse($id->dataJogo)->format('d-m-Y') }}</td>
                         <td>
                             <a class="btn btn-secondary" href="/editarPartida/{{$id->id}}">
                                 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-pencil-fill" viewBox="0 0 16 16">

@@ -1,9 +1,7 @@
 <x-layout titulo="Editar Partida">
     <div class="pagina-centro">
         <form class="form-control" action="../atualizarPartida/{{$dado->id}}" method="GET">
-            <label>id: </label>
-            <input type="number" id="id" name="id" value="{{$dado->id}}" disabled required/><br><br>
-
+            
             <label>Primeiro Time: </label>
             <input type="text" id="primeiroTime" name="primeiroTime" value="{{$dado->primeiroTime}}" required/><br><br>
 
@@ -19,11 +17,11 @@
             <label>Data do Jogo</Data>: </label>
             <input type="date" id="datajogo" name="dataJogo" value="{{$dado->dataJogo}}" required/><br><br>
 
-            <button class="btn btn-primary" type="submit">Atualizar</button>
-            <a class="btn btn-primary" href="../consultarPartida">Voltar</a>
+            <button class="btn btn-secondary" type="submit">Atualizar</button>
+            <a class="btn btn-secondary" href="../consultarPartida">Voltar</a>
 
             <!-- Button trigger modal -->
-            <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal">
+            <button type="submit" class="btn btn-secondary" data-bs-toggle="modal" data-bs-target="#exampleModal">
             Excluir
             </button>
 
@@ -39,8 +37,8 @@
                         Tem certeza que deseja excluir: {{$dado->id}}?
                     </div>
                         <div class="modal-footer">
-                            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Não</button>
-                            <a type="button" class="btn btn-secondary" href="/excluirPartida/{{$dado->id}}">Sim</a>
+                            <button type="submit" class="btn btn-secondary" data-bs-dismiss="modal">Não</button>
+                            <a type="submit" class="btn btn-secondary" href="/excluirPartida/{{$dado->id}}">Sim</a>
                         </div>
                     </div>
                 </div>

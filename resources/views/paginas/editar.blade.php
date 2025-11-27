@@ -1,4 +1,4 @@
-<x-layout titulo="Editar">
+<x-layout titulo="Editar Time">
     <div class="pagina-centro">
         <form class="form-control" action="../atualizar/{{$dado->id}}" method="GET">
             
@@ -15,7 +15,7 @@
             <a class="btn btn-secondary" href="../consultar">Voltar</a>
 
             <!-- Button trigger modal -->
-            <button type="button" class="btn btn-secondary" data-bs-toggle="modal" data-bs-target="#exampleModal">
+            <button type="submit" class="btn btn-secondary" data-bs-toggle="modal" data-bs-target="#exampleModal">
             Excluir
             </button>
 
@@ -31,8 +31,8 @@
                         Tem certeza que deseja excluir: {{$dado->id}}?
                     </div>
                     <div class="modal-footer">
-                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Não</button>
-                        <a type="button" class="btn btn-secondary" href="/excluir/{{$dado->id}}">Sim</a>
+                        <button type="submit" class="btn btn-secondary" data-bs-dismiss="modal">Não</button>
+                        <a type="submit" class="btn btn-secondary" href="/excluir/{{$dado->id}}">Sim</a>
                     </div>
                     </div>
                 </div>
