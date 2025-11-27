@@ -1,0 +1,68 @@
+body {
+   background-Image: url('../img/fundo.jpg');
+    background-size: cover;    
+    background-repeat: no-repeat;   
+   
+}
+h1{
+    text-align: center;
+}
+/* Centraliza todo o conteúdo da página */
+.pagina-centro {
+    max-width: 900px;
+    margin: 30px auto;
+    text-align: center;
+}
+
+/* Centraliza a tabela e melhora visual */
+.tabela-partidas {
+    width: 100%;
+    margin: 0 auto 30px auto;
+    border-collapse: collapse;
+}
+
+.tabela-partidas th {
+    background: #343a40;
+    color: #fff;
+    padding: 10px;
+    text-align: center;
+}
+
+.tabela-partidas td {
+    padding: 10px;
+    border: 1px solid #ccc;
+    text-align: center;
+}
+
+/* Centraliza os botões */
+.botoes-centro {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.container {
+    max-width: 500px;
+    margin: 50px auto; /* centraliza horizontalmente e dá margem superior */
+    padding: 20px;
+    background-color: #f8f9fa;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+/* Espaçamento entre campos */
+.mb3 {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* Centraliza os botões */
+.botoes-centro {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+
